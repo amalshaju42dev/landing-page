@@ -1,5 +1,6 @@
 const configuredSiteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://amalshaju42dev.github.io/landing-page";
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+  "https://amalshaju42dev.github.io/landing-page";
 
 export const siteUrl = configuredSiteUrl.replace(/\/+$/, "");
 

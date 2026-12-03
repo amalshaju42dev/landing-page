@@ -17,11 +17,14 @@ export const metadata: Metadata = {
     description:
       "Documented SEO, Meta Ads, agency internship, and independent project work with honest result labeling.",
     url: "/projects",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Amal Digital | Digital Marketer in Kannur" }],
   },
   twitter: {
+    card: "summary_large_image",
     title: "Projects and Case Studies | Amal Digital",
     description:
       "Documented SEO, Meta Ads, agency internship, and independent project work with honest result labeling.",
+    images: ["/twitter-image"],
   },
 };
 

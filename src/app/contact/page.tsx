@@ -19,11 +19,14 @@ export const metadata: Metadata = {
     description:
       "Start a conversation about SEO, Meta Ads, digital marketing strategy, or website optimization.",
     url: "/contact",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Amal Digital | Digital Marketer in Kannur" }],
   },
   twitter: {
+    card: "summary_large_image",
     title: "Contact Amal Digital | Digital Marketer in Kannur",
     description:
       "Start a conversation about SEO, Meta Ads, digital marketing strategy, or website optimization.",
+    images: ["/twitter-image"],
   },
 };
 

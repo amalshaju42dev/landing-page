@@ -17,11 +17,14 @@ export const metadata: Metadata = {
     description:
       "SEO, Meta Ads management, digital marketing strategy, and website optimization for growing businesses.",
     url: "/services",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Amal Digital | Digital Marketer in Kannur" }],
   },
   twitter: {
+    card: "summary_large_image",
     title: "Digital Marketing Services in Kannur | Amal Digital",
     description:
       "SEO, Meta Ads management, digital marketing strategy, and website optimization for growing businesses.",
+    images: ["/twitter-image"],
   },
 };
 

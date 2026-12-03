@@ -17,11 +17,14 @@ export const metadata: Metadata = {
     description:
       "SEO, paid advertising, analytics, and tools for a practical digital marketing workflow.",
     url: "/skills",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Amal Digital | Digital Marketer in Kannur" }],
   },
   twitter: {
+    card: "summary_large_image",
     title: "Skills and Tools | Amal Digital",
     description:
       "SEO, paid advertising, analytics, and tools for a practical digital marketing workflow.",
+    images: ["/twitter-image"],
   },
 };
 

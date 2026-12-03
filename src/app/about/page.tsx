@@ -19,11 +19,14 @@ export const metadata: Metadata = {
     description:
       "BCA education, Aviv Academy digital marketing training, Acodez SEO internship exposure, and a practical growth mindset.",
     url: "/about",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Amal Digital | Digital Marketer in Kannur" }],
   },
   twitter: {
+    card: "summary_large_image",
     title: "About Amal Shaju | Digital Marketer in Kannur",
     description:
       "BCA education, Aviv Academy digital marketing training, Acodez SEO internship exposure, and a practical growth mindset.",
+    images: ["/twitter-image"],
   },
 };
 

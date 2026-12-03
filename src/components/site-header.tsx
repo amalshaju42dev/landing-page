@@ -21,7 +21,12 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-[#080812]/85 backdrop-blur-xl">
       <div className="mx-auto flex h-18 w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
-        <Link href="/" className="flex items-center gap-3" aria-label={`${site.brand} home`}>
+        <Link
+          href="/"
+          onClick={() => setOpen(false)}
+          className="flex items-center gap-3"
+          aria-label={`${site.brand} home`}
+        >
           <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-violet-600 to-blue-600 text-white shadow-lg shadow-violet-950/40">
             <TrendingUp className="h-5 w-5" aria-hidden="true" />
           </span>
@@ -77,7 +82,7 @@ export function SiteHeader() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.2 }}
-            className="border-t border-white/10 bg-[#080812]/95 px-5 pb-6 pt-4 backdrop-blur-xl lg:hidden"
+            className="max-h-[calc(100vh-4.5rem)] overflow-y-auto overscroll-contain border-t border-white/10 bg-[#080812]/95 px-5 pb-6 pt-4 backdrop-blur-xl lg:hidden"
             aria-label="Mobile navigation"
           >
             <div className="flex flex-col gap-2">

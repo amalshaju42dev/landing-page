@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { navLinks, siteUrl } from "@/lib/site";
+import { absoluteUrl, navLinks } from "@/lib/site";
 
 const lastModified = "2026-12-03";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: siteUrl,
+      url: absoluteUrl(),
       lastModified,
       changeFrequency: "monthly",
       priority: 1,
@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...navLinks
       .filter((link) => link.href !== "/")
       .map((link) => ({
-        url: new URL(link.href, siteUrl).toString(),
+        url: absoluteUrl(link.href),
         lastModified,
         changeFrequency: "monthly" as const,
         priority: 0.8,

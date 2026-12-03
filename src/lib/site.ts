@@ -1,5 +1,7 @@
-export const siteUrl =
+const configuredSiteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://amalshaju42dev.github.io/landing-page";
+
+export const siteUrl = configuredSiteUrl.replace(/\/+$/, "");
 
 export const site = {
   name: "Amal Shaju",
@@ -23,5 +25,8 @@ export const navLinks = [
 ] as const;
 
 export function absoluteUrl(path = "/") {
-  return new URL(path, siteUrl).toString();
+  const base = new URL(siteUrl);
+  const basePath = base.pathname === "/" ? "" : base.pathname.replace(/\/+$/, "");
+  const cleanPath = path.replace(/^\/+/, "");
+  return new URL(`${basePath}/${cleanPath}`, base.origin).toString();
 }

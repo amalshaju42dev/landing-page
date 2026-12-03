@@ -15,6 +15,8 @@ export function SiteFooter() {
           <div className="mt-5 flex items-center gap-3">
             <a
               href={`mailto:${site.email}`}
+              data-track-event="email_click"
+              data-track-label="footer_email_icon"
               className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/5 text-slate-300 transition hover:border-violet-400/50 hover:text-white"
               aria-label="Email Amal Shaju"
             >
@@ -22,6 +24,8 @@ export function SiteFooter() {
             </a>
             <a
               href={site.whatsapp}
+              data-track-event="whatsapp_click"
+              data-track-label="footer_whatsapp_icon"
               target="_blank"
               rel="noopener noreferrer"
               className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/5 text-slate-300 transition hover:border-violet-400/50 hover:text-white"
@@ -31,6 +35,8 @@ export function SiteFooter() {
             </a>
             <a
               href={site.github}
+              data-track-event="github_click"
+              data-track-label="footer_github_icon"
               target="_blank"
               rel="noopener noreferrer"
               className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/5 text-slate-300 transition hover:border-violet-400/50 hover:text-white"
@@ -62,12 +68,12 @@ export function SiteFooter() {
               {site.location}
             </li>
             <li>
-              <a href={`mailto:${site.email}`} className="transition hover:text-white">
+              <a href={`mailto:${site.email}`} data-track-event="email_click" data-track-label="footer_email" className="transition hover:text-white">
                 {site.email}
               </a>
             </li>
             <li>
-              <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="transition hover:text-white">
+              <a href={site.whatsapp} data-track-event="whatsapp_click" data-track-label="footer_whatsapp" target="_blank" rel="noopener noreferrer" className="transition hover:text-white">
                 WhatsApp: {site.phoneDisplay}
               </a>
             </li>

@@ -84,7 +84,7 @@ export default function ServicesPage() {
               description="As a developing digital marketing professional, the portfolio avoids claiming expertise beyond practical experience. The right first step is usually a focused audit, campaign plan, or website review."
             />
             <Reveal delay={0.1} className="mt-8">
-              <CtaLink href="/contact">
+              <CtaLink href="/contact" trackEvent="cta_click" trackLabel="services_contact">
                 Start a Conversation
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </CtaLink>

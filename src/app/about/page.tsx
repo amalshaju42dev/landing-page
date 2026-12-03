@@ -215,7 +215,7 @@ export default function AboutPage() {
               The best starting point is a conversation about your business, current marketing
               challenge, and the outcome you want to improve.
             </p>
-            <CtaLink href="/contact" className="mt-7">
+            <CtaLink href="/contact" className="mt-7" trackEvent="cta_click" trackLabel="about_contact">
               Start a Conversation
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </CtaLink>

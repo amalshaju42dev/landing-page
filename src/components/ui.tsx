@@ -59,11 +59,15 @@ export function CtaLink({
   children,
   variant = "primary",
   className = "",
+  trackEvent,
+  trackLabel,
 }: {
   href: string;
   children: ReactNode;
   variant?: "primary" | "secondary";
   className?: string;
+  trackEvent?: string;
+  trackLabel?: string;
 }) {
   const base =
     "inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition focus:outline-none focus:ring-2 focus:ring-violet-400 focus:ring-offset-2 focus:ring-offset-[#080812]";
@@ -73,17 +77,20 @@ export function CtaLink({
       : "border border-white/15 bg-white/5 text-white hover:border-violet-400/60 hover:bg-white/10";
 
   const isExternal = href.startsWith("http") || href.startsWith("mailto:") || href.startsWith("tel:");
+  const trackingProps = trackEvent
+    ? { "data-track-event": trackEvent, "data-track-label": trackLabel }
+    : {};
 
   if (isExternal) {
     return (
-      <a href={href} className={`${base} ${styles} ${className}`}>
+      <a href={href} {...trackingProps} className={`${base} ${styles} ${className}`}>
         {children}
       </a>
     );
   }
 
   return (
-    <Link href={href} className={`${base} ${styles} ${className}`}>
+    <Link href={href} {...trackingProps} className={`${base} ${styles} ${className}`}>
       {children}
     </Link>
   );

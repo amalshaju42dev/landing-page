@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
 import { CheckCircle2, Send } from "lucide-react";
+import { trackEvent } from "@/lib/analytics";
 
 const inputClass =
   "w-full rounded-xl border border-white/10 bg-[#0b0b16] px-4 py-3 text-sm text-white placeholder:text-slate-500 outline-none transition focus:border-violet-400/70 focus:ring-2 focus:ring-violet-500/20";
@@ -12,6 +13,7 @@ export function ContactForm() {
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    trackEvent("contact_form_submit_preview", { form_backend_connected: false });
     setSubmitted(true);
   }
 

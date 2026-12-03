@@ -56,6 +56,8 @@ export function SiteHeader() {
           })}
           <Link
             href="/contact"
+            data-track-event="cta_click"
+            data-track-label="header_contact"
             className="ml-3 rounded-full bg-gradient-to-r from-violet-600 to-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:from-violet-500 hover:to-blue-500"
           >
             Let&apos;s Work Together
@@ -106,6 +108,8 @@ export function SiteHeader() {
               })}
               <Link
                 href="/contact"
+                data-track-event="cta_click"
+                data-track-label="mobile_header_contact"
                 onClick={() => setOpen(false)}
                 className="mt-2 rounded-xl bg-gradient-to-r from-violet-600 to-blue-600 px-4 py-3 text-center text-sm font-semibold text-white"
               >

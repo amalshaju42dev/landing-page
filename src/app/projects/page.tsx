@@ -91,7 +91,7 @@ export default function ProjectsPage() {
               description="The current portfolio intentionally avoids fake traffic charts, invented rankings, and unverified lead claims. When client approval or public evidence is available, project pages can include screenshots and approved metrics."
             />
             <Reveal delay={0.1} className="mt-8">
-              <CtaLink href="/contact">
+              <CtaLink href="/contact" trackEvent="cta_click" trackLabel="projects_contact">
                 Discuss a project
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </CtaLink>

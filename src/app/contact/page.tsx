@@ -70,6 +70,8 @@ export default function ContactPage() {
                 <div className="mt-5 space-y-4">
                   <a
                     href={`mailto:${site.email}`}
+                    data-track-event="email_click"
+                    data-track-label="contact_page_email"
                     className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-slate-200 transition hover:border-violet-400/40 hover:text-white"
                   >
                     <Mail className="h-5 w-5 text-violet-300" aria-hidden="true" />
@@ -77,6 +79,8 @@ export default function ContactPage() {
                   </a>
                   <a
                     href={site.whatsapp}
+                    data-track-event="whatsapp_click"
+                    data-track-label="contact_page_whatsapp"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-slate-200 transition hover:border-violet-400/40 hover:text-white"
@@ -90,6 +94,8 @@ export default function ContactPage() {
                   </div>
                   <a
                     href={site.github}
+                    data-track-event="github_click"
+                    data-track-label="contact_page_github"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-slate-200 transition hover:border-violet-400/40 hover:text-white"
@@ -100,6 +106,8 @@ export default function ContactPage() {
                   {site.linkedin ? (
                     <a
                       href={site.linkedin}
+                      data-track-event="linkedin_click"
+                      data-track-label="contact_page_linkedin"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-slate-200 transition hover:border-violet-400/40 hover:text-white"

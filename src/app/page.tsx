@@ -58,11 +58,11 @@ export default function Home() {
               </p>
             </Reveal>
             <Reveal delay={0.15} className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <CtaLink href="/projects">
+              <CtaLink href="/projects" trackEvent="cta_click" trackLabel="hero_explore_work">
                 Explore My Work
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </CtaLink>
-              <CtaLink href="/contact" variant="secondary">
+              <CtaLink href="/contact" variant="secondary" trackEvent="cta_click" trackLabel="hero_contact">
                 Let&apos;s Work Together
               </CtaLink>
             </Reveal>
@@ -207,8 +207,8 @@ export default function Home() {
                 SEO, Meta Ads, or website optimization.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <CtaLink href="/contact">Start a Conversation</CtaLink>
-                <CtaLink href="/about" variant="secondary">
+                <CtaLink href="/contact" trackEvent="cta_click" trackLabel="final_contact">Start a Conversation</CtaLink>
+                <CtaLink href="/about" variant="secondary" trackEvent="cta_click" trackLabel="final_about">
                   Learn more about me
                 </CtaLink>
               </div>

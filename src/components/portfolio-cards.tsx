@@ -52,7 +52,7 @@ export function ServiceCard({ service, index }: { service: Service; index: numbe
         <div className="mt-5 flex-1">
           <List items={service.deliverables} />
         </div>
-        <CtaLink href="/contact" variant="secondary" className="mt-6 w-full">
+        <CtaLink href="/contact" variant="secondary" className="mt-6 w-full" trackEvent="cta_click" trackLabel="service_discuss">
           Discuss this service
         </CtaLink>
       </Card>

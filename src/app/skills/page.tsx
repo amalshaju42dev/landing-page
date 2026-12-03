@@ -119,7 +119,7 @@ export default function SkillsPage() {
               A first conversation can clarify whether SEO, Meta Ads, analytics, or website
               optimization is the most practical starting point.
             </p>
-            <CtaLink href="/contact" className="mt-7">
+            <CtaLink href="/contact" className="mt-7" trackEvent="cta_click" trackLabel="skills_contact">
               Start a Conversation
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </CtaLink>

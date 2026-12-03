@@ -64,13 +64,15 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
   return (
     <Reveal delay={index * 0.06} className="h-full">
       <Card className="flex h-full flex-col overflow-hidden p-0">
-        <div className="relative border-b border-white/10 bg-gradient-to-br from-violet-700/30 via-[#101024] to-blue-700/20 p-6">
-          <div className="absolute right-5 top-5 rounded-full border border-white/15 bg-black/20 px-3 py-1 text-xs font-medium text-slate-200">
-            {project.status}
+        <div className="border-b border-white/10 bg-gradient-to-br from-violet-700/30 via-[#101024] to-blue-700/20 p-6">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-violet-200">
+              {project.industry}
+            </p>
+            <div className="shrink-0 rounded-full border border-white/15 bg-black/20 px-3 py-1 text-xs font-medium text-slate-200">
+              {project.status}
+            </div>
           </div>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-violet-200">
-            {project.industry}
-          </p>
           <h3 className="mt-3 text-2xl font-semibold text-white">{project.title}</h3>
           <p className="mt-2 text-sm text-slate-300">Focus: {project.focus}</p>
         </div>

@@ -12,7 +12,7 @@ export const site = {
   email: "amalshaju420@gmail.com",
   phoneDisplay: "+91 81388 01271",
   whatsapp: "https://wa.me/918138801271",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/amal-shaju-318a8b36b/",
   github: "https://github.com/amalshaju42dev",
 } as const;
 

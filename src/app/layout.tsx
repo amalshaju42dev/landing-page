@@ -79,7 +79,7 @@ const jsonLd = {
         "Digital Marketing Strategy",
         "Website Optimization",
       ],
-      sameAs: [site.github],
+      sameAs: [site.github, site.linkedin],
     },
     {
       "@type": "WebSite",

@@ -83,6 +83,10 @@ export function ContactForm() {
         />
       </label>
 
+      <p className="mt-5 text-sm leading-6 text-slate-400">
+        Preview only: this form does not send messages yet.
+      </p>
+
       <button
         type="submit"
         className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-violet-600 to-blue-600 px-6 py-3 text-sm font-semibold text-white transition hover:from-violet-500 hover:to-blue-500 sm:w-auto"
